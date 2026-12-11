@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-224915-CCC9-ErdosSelfridgeSingleExponentPrimeInConsecutiveProducts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$ and every integer $k\\ge 4$, consider the product of the $k$ consecutive integers immediately following $n$.\n\n$$P_k(n)=\\prod_{i=1}^{k}(n+i).$$\n\nErdős and Selfridge conjectured that there is a prime $p$ such that\n\n$$p>k,\\qquad p\\mid P_k(n),\\qquad p^2\\nmid P_k(n).$$",
+          "title": "Erdős–Selfridge conjecture on a large prime of exponent one in consecutive products",
+          "value": "The conjecture asks for a prime that exceeds the length of the consecutive block and occurs to exponent exactly one in its product."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$ 和每个满足 $k\\ge 4$ 的整数 $k$，考虑紧随 $n$ 的 $k$ 个连续整数的乘积。\n\n$$P_k(n)=\\prod_{i=1}^{k}(n+i).$$\n\n埃尔德什与塞尔弗里奇猜想，存在素数 $p$ 满足\n\n$$p>k,\\qquad p\\mid P_k(n),\\qquad p^2\\nmid P_k(n).$$",
+          "title": "埃尔德什与塞尔弗里奇关于连续整数乘积中指数恰为一的大素因子的猜想",
+          "value": "这项猜想询问，连续整数块的乘积是否总有一个大于块长度、且在乘积中指数恰为一的素因子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed page 353, the conjecture beginning “Selfridge and I conjectured” in the opening paragraph on the product of consecutive integers.",
+        "path": "README.md",
+        "prior_credit": "Erdős and Selfridge proved that a product of consecutive integers beginning above one and having at least two factors is never a perfect power. Erdős cites the Sylvester–Schur theorem for a weaker large prime divisor conclusion when the starting parameter is at least the length. For the full positive-integer domain registered here, the five consecutive integers starting at two have product seven hundred twenty, with prime divisors two, three, and five. This gives a counterexample to the registered conjecture.",
+        "revision": "41501e992e9e47ff54f19c510bd4dd677e24d1e2",
+        "sha256": "e7ab702134705d87cae5910ae269ac227c931579a4db72f94c9a7943a8e76071"
+      },
+      "state": "preparing",
+      "target_digest": "26bb1ff5db1a2aa49522fed8df9391e25b4992faa715fcc7543f83736e99320b"
+    }
+  }
 }
