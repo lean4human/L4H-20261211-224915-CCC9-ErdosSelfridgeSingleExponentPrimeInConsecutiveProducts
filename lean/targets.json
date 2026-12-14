@@ -32,8 +32,8 @@
         "locator": "Printed page 353, the conjecture beginning “Selfridge and I conjectured” in the opening paragraph on the product of consecutive integers.",
         "path": "README.md",
         "prior_credit": "Erdős and Selfridge proved that a product of consecutive integers beginning above one and having at least two factors is never a perfect power. Erdős cites the Sylvester–Schur theorem for a weaker large prime divisor conclusion when the starting parameter is at least the length. For the full positive-integer domain registered here, the five consecutive integers starting at two have product seven hundred twenty, with prime divisors two, three, and five. This gives a counterexample to the registered conjecture.",
-        "revision": "41501e992e9e47ff54f19c510bd4dd677e24d1e2",
-        "sha256": "e7ab702134705d87cae5910ae269ac227c931579a4db72f94c9a7943a8e76071"
+        "revision": "628b6b997a8eaf817bb03ec25f1d5ea879d20284",
+        "sha256": "d61657cfc489a4a2b46d47d6ccb661dea3a7971d95f4f20713158f56e953094e"
       },
       "state": "preparing",
       "target_digest": "26bb1ff5db1a2aa49522fed8df9391e25b4992faa715fcc7543f83736e99320b"
